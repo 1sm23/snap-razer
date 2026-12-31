@@ -12,9 +12,9 @@
     "preview": "npm run build && wrangler dev"
   },
   "dependencies": {
-    "@fontsource-variable/noto-sans-sc": "^5.2.10",
-    "@fontsource-variable/nunito": "^5.2.7",
-    "@fontsource/zcool-kuaile": "^5.2.8",
+    "@fontsource-variable/noto-sans-sc": "^6.0.0",
+    "@fontsource-variable/nunito": "^6.0.0",
+    "@fontsource/zcool-kuaile": "^6.0.0",
     "@iconify-icons/lucide": "^1.2.135",
     "@iconify-icons/simple-icons": "^1.2.74",
     "@iconify/react": "^6.0.2",
